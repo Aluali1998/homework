@@ -18,6 +18,8 @@
     #e49031 93%
   );
   --green-color: #61bb75;
+  --yellow-color: #cbcb18;
+  --red-color: #de0e0e;
   --bg-text-color: linear-gradient(
     180deg,
     rgba(61, 79, 59, 0.37) 0%,

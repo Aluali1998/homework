@@ -7,7 +7,7 @@ const headerMain = document.querySelector(".header__main");
 
 const mediaQuery = window.matchMedia("(max-width: 1220px)");
 
-langButton.addEventListener("click", (event) => {
+langButton.addEventListener("click", () => {
   langList.classList.toggle("active");
 });
 
